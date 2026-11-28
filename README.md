@@ -4,7 +4,7 @@
 A function to fetch a line from file descriptor.
 
 # Instructions
-`cc {YOUR_MAIN.c} get_next_line.c` : to compile both sources.
+`cc {YOUR_MAIN.c} get_next_line.c get_next_line_utils.c` : to compile both sources.
 
 # Resources
 
