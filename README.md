@@ -8,3 +8,6 @@ A function to fetch a line from file descriptor.
 
 # Resources
 
+- Google search engine
+- Linux manual page
+- Wisdom from peers at 42 Bangkok
